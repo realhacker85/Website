@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Hub</title>
+
+<style>
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(135deg,#1abc9c,#3498db);
+color:#fff;
+text-align:center;
+padding:100px 20px;
+}
+
+header h1{
+font-size:3em;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:12px 25px;
+background:#fff;
+color:#333;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* SECTION */
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+background:#fff;
+width:250px;
+margin:15px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.4s;
+opacity:0;
+transform:translateY(50px);
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* FOOTER */
+footer{
+background:#2c3e50;
+color:#fff;
+text-align:center;
+padding:20px;
+}
+</style>
+<meta name="description" content="Health Hub Tanzania - Tiba ya kisukari, presha, UTI, PID, bawasili. Wasiliana nasi WhatsApp 255799897275">
+<meta name="keywords" content="tiba kisukari Tanzania, presha, UTI, PID, bawasili, health hub dar es salaam">
+<meta name="author" content="Health Hub">
+</head>
+
+<body>
+
+<header>
+<h1>HEALTH HUB</h1>
+<p>Huduma Bora za Afya Mtandaoni</p>
+
+<a href="tezidume.html" class="btn">Anza Hapa</a>
+<a href="https://wa.me/255799897275" class="btn">WhatsApp</a>
+</header>
+
+<div class="section">
+<h2>Huduma Zetu</h2>
+
+<div class="cards">
+<a href="tezidume.html"><div class="card">Tezidume</div></a>
+<a href="pid.html"><div class="card">PID</div></a>
+<a href="uvimbe.html"><div class="card">Uvimbe</div></a>
+<a href="vidonda.html"><div class="card">Vidonda</div></a>
+<a href="kisukari.html"><div class="card">Kisukari</div></a>
+<a href="presha.html"><div class="card">Presha</div></a>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Kwa nini uchague Health Hub?</h2>
+<p>✔ Huduma ya haraka  
+✔ Ushauri wa kitaalamu  
+✔ Mawasiliano ya moja kwa moja WhatsApp  
+✔ Faragha ya mteja inalindwa</p>
+</div>
+
+<footer>
+<p>© Health Hub | 255799897275</p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/255799897275" style="position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;text-decoration:none;">💬</a>
+
+<!-- CHATBOT -->
+<button onclick="toggleChat()" style="position:fixed;bottom:20px;right:20px;background:#3498db;color:#fff;border:none;border-radius:50%;width:60px;height:60px;">🤖</button>
+
+<div id="chatbox" style="display:none;position:fixed;bottom:90px;right:20px;width:300px;background:#fff;padding:10px;border-radius:10px;">
+<h4>Health Bot</h4>
+<div id="messages"></div>
+<input id="input" style="width:100%;">
+<button onclick="send()">Send</button>
+</div>
+
+<script>
+// animation
+const cards=document.querySelectorAll(".card");
+window.addEventListener("scroll",()=>{
+cards.forEach(card=>{
+if(card.getBoundingClientRect().top < window.innerHeight){
+card.classList.add("show");
+}
+});
+});
+
+// chatbot
+function toggleChat(){
+let box=document.getElementById("chatbox");
+box.style.display = box.style.display==="none" ? "block" : "none";
+}
+
+function send(){
+let input=document.getElementById("input").value.toLowerCase();
+let messages=document.getElementById("messages");
+
+messages.innerHTML+=`<p><b>You:</b> ${input}</p>`;
+
+let reply="Wasiliana nasi WhatsApp: 255799897275";
+
+if(input.includes("kisukari")){
+reply="Dalili za kisukari: kiu, kukojoa sana, uchovu.";
+}
+else if(input.includes("presha")){
+reply="Presha ni hatari, inaweza kusababisha stroke.";
+}
+else if(input.includes("tiba")){
+reply="Pata ushauri kamili kupitia WhatsApp.";
+}
+
+messages.innerHTML+=`<p><b>Bot:</b> ${reply}</p>`;
+}
+</script>
+
+</body>
+</html>

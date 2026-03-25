@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Hub - Bawasili</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+    body { background-color:#fff8f8; color:#111; line-height:1.6; scroll-behavior:smooth; }
+    a { text-decoration:none; }
+
+    /* Header */
+    header {
+        background: linear-gradient(135deg,#c0392b,#e74c3c);
+        color:#fff;
+        text-align:center;
+        padding:80px 20px;
+    }
+    header h1 { font-size:3rem; margin-bottom:10px; }
+    header p { font-size:1.2rem; margin-bottom:20px; }
+    header .btn { padding:12px 25px; background:#fff; color:#c0392b; border-radius:25px; font-weight:bold; display:inline-block; transition:0.3s; }
+    header .btn:hover { background:#fce5e5; }
+
+    /* Navigation */
+    nav { position:sticky; top:0; background:#e74c3c; display:flex; justify-content:center; gap:20px; padding:15px 0; z-index:100; }
+    nav a { color:#fff; font-weight:bold; transition:0.3s; }
+    nav a:hover { color:#fffacd; }
+
+    /* Sections */
+    section { padding:60px 20px; max-width:1000px; margin:auto; }
+    section h2 { text-align:center; margin-bottom:40px; font-size:2rem; color:#c0392b; }
+
+    /* About */
+    #about p { text-align:justify; font-size:1.1rem; margin-bottom:20px; }
+    #about img { display:block; margin:20px auto; width:150px; }
+
+    /* Services */
+    .services { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+    .service { background:#fff; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1); flex:1 1 280px; text-align:center; padding:25px; transition:0.3s; }
+    .service:hover { transform:translateY(-10px); box-shadow:0 8px 25px rgba(0,0,0,0.2); }
+    .service img { width:100px; height:100px; object-fit:contain; margin-bottom:15px; }
+
+    /* Contact */
+    #contact p { text-align:center; margin-bottom:15px; font-size:1.1rem; }
+    #contact .btn { display:block; margin:20px auto 0; }
+
+    /* Comment Form */
+    form { max-width:600px; margin:auto; }
+    form label { font-weight:bold; margin-top:15px; display:block; }
+    form input, form textarea { width:100%; padding:12px; margin-top:5px; border-radius:8px; border:1px solid #ccc; font-size:1rem; }
+    form button { margin-top:20px; padding:12px 25px; background:#c0392b; color:#fff; border-radius:25px; border:none; cursor:pointer; font-weight:bold; transition:0.3s; display:inline-block; }
+    form button:hover { background:#e74c3c; }
+
+    /* Footer */
+    footer { text-align:center; padding:30px 0; background:#c0392b; color:#fff; margin-top:50px; }
+
+    /* Responsive */
+    @media(max-width:768px){ .services{flex-direction:column;} header h1{font-size:2.5rem;} section h2{font-size:1.8rem;} }
+</style>
+
+<meta name="description" content="Health Hub Tanzania - Tiba ya kisukari, presha, UTI, PID, bawasili. Wasiliana nasi WhatsApp 255799897275">
+<meta name="keywords" content="tiba kisukari Tanzania, presha, UTI, PID, bawasili, health hub dar es salaam">
+<meta name="author" content="Health Hub">
+</head>
+<body>
+
+<header>
+    <h1>Health Hub</h1>
+    <p>Huduma za kutibu bawasili na kutunza afya yako kwa uangalifu.</p>
+    <a href="https://wa.me/255799897275" target="_blank" class="btn">Tuma WhatsApp Sasa</a>
+</header>
+
+<nav>
+    <a href="#about">Kuhusu Bawasili</a>
+    <a href="#services">Huduma Zetu</a>
+    <a href="#contact">Contact</a>
+    <a href="#comments">Tuma Comment</a>
+</nav>
+
+<section id="about">
+    <h2>Kuhusu Gojwa la Bawasili</h2>
+    <p>Bawasili ni hali ya mishipa ya damu katika eneo la mfereji wa nyuma kuwa kubwa au kuvimba, ikisababisha maumivu, kutapika damu, na kero nyingine. Health Hub inakupa uchunguzi wa kitaalamu, ushauri wa matibabu, na mbinu za kupunguza maumivu na kuvimba kwa njia salama.</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Medical Checkup">
+</section>
+
+<section id="services">
+    <h2>Huduma Zetu</h2>
+    <div class="services">
+        <div class="service">
+            <img src="https://cdn-icons-png.flaticon.com/512/3022/3022450.png" alt="Checkup">
+            <h3>Kuchunguza Mwili</h3>
+            <p>Uchunguzi wa mfumo wa mwili mzima, ukiwemo eneo la mfereji wa nyuma kwa shilingi 25,000.</p>
+        </div>
+        <div class="service">
+            <img src="https://cdn-icons-png.flaticon.com/512/2950/2950662.png" alt="Consultation">
+            <h3>Ushauri wa Afya</h3>
+            <p>Pata ushauri wa kitaalamu juu ya bawasili na maradhi mengine ya mfereji wa nyuma.</p>
+        </div>
+        <div class="service">
+            <img src="https://cdn-icons-png.flaticon.com/512/2910/2910767.png" alt="Medication">
+            <h3>Supplements & Dawa</h3>
+            <p>Huduma za kupata virutubisho na dawa zinazosaidia kupunguza maumivu na kuvimba kwa bawasili.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Wasiliana Nasi</h2>
+    <p>Simu: +255 799 897275</p>
+    <p>Email: <a href="mailto:healthhub@example.com">healthhub@example.com</a></p>
+    <a href="https://wa.me/255799897275" target="_blank" class="btn">Tuma WhatsApp Sasa</a>
+</section>
+
+<section id="comments">
+    <h2>Tuma Comment / Maoni</h2>
+    <form id="commentForm">
+        <label for="name">Jina:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Namba ya Simu:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <label for="message">Ujumbe wako:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Tuma Comment</button>
+    </form>
+    <a id="waButton" class="btn" href="#" target="_blank" style="margin-top:15px; display:block; text-align:center;">Tuma Comments kwa WhatsApp</a>
+    <a id="emailButton" class="btn" href="#" target="_blank" style="margin-top:15px; display:block; text-align:center;">Tuma Comments kwa Email</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Health Hub. Haki zote zimehifadhiwa.</p>
+</footer>
+
+<script>
+const form = document.getElementById("commentForm");
+const waButton = document.getElementById("waButton");
+const emailButton = document.getElementById("emailButton");
+
+form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const name = encodeURIComponent(document.getElementById("name").value);
+    const email = encodeURIComponent(document.getElementById("email").value);
+    const phone = encodeURIComponent(document.getElementById("phone").value);
+    const message = encodeURIComponent(document.getElementById("message").value);
+
+    const whatsappNumber = "255799897275";
+    const waMessage = `Jina: ${name}%0AEmail: ${email}%0ANamba: ${phone}%0AUjumbe: ${message}`;
+    waButton.href = `https://wa.me/${whatsappNumber}?text=${waMessage}`;
+
+    const mailtoSubject = encodeURIComponent("Comment kutoka Health Hub Website");
+    const mailtoBody = `Jina: ${name}\nEmail: ${email}\nNamba: ${phone}\nUjumbe: ${message}`;
+    emailButton.href = `mailto:healthhub@example.com?subject=${mailtoSubject}&body=${encodeURIComponent(mailtoBody)}`;
+
+    alert("Comment yako iko tayari kutumwa! Bonyeza WhatsApp au Email button hapa chini.");
+    form.reset();
+});
+</script>
+
+<!-- FLOAT BUTTON -->
+<button onclick="toggleChat()" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;border:none;border-radius:50%;width:60px;height:60px;font-size:22px;">💬</button>
+
+<!-- CHATBOX -->
+<div id="chatbox" style="display:none;position:fixed;bottom:90px;right:20px;width:300px;background:#fff;border-radius:15px;padding:10px;box-shadow:0 0 10px rgba(0,0,0,0.3);">
+<h4>Health Bot</h4>
+<div id="messages" style="height:200px;overflow:auto;"></div>
+<input id="input" placeholder="Uliza swali..." style="width:100%;padding:8px;">
+<button onclick="send()">Send</button>
+</div>
+
+<script>
+function toggleChat(){
+let box=document.getElementById("chatbox");
+box.style.display = box.style.display==="none" ? "block" : "none";
+}
+
+function send(){
+let input=document.getElementById("input").value.toLowerCase();
+let messages=document.getElementById("messages");
+
+messages.innerHTML+=`<p><b>You:</b> ${input}</p>`;
+
+let reply="Samahani, tafadhali wasiliana na Health Hub kupitia WhatsApp: https://wa.me/255799897275";
+
+// SMART RESPONSES
+if(input.includes("kisukari")){
+reply="Kisukari ni ugonjwa wa sukari nyingi kwenye damu. Dalili: kiu, kukojoa sana, uchovu.";
+}
+else if(input.includes("presha")){
+reply="Presha ni shinikizo la damu kupanda. Inaweza kusababisha stroke au heart attack.";
+}
+else if(input.includes("uti")){
+reply="UTI ni maambukizi ya njia ya mkojo. Dalili: maumivu wakati wa kukojoa.";
+}
+else if(input.includes("bawasili")){
+reply="Bawasili husababisha maumivu au damu wakati wa haja kubwa.";
+}
+else if(input.includes("pid")){
+reply="PID ni maambukizi ya uzazi kwa wanawake, yanaweza kusababisha utasa.";
+}
+else if(input.includes("tezidume")){
+reply="Tezidume huathiri wanaume, husababisha matatizo ya kukojoa.";
+}
+else if(input.includes("contact") || input.includes("namba")){
+reply="Wasiliana nasi: 255799897275 (WhatsApp available)";
+}
+
+messages.innerHTML+=`<p><b>Bot:</b> ${reply}</p>`;
+document.getElementById("input").value="";
+}
+</script>
+
+</body>
+</html>

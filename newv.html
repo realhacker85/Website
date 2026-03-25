@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Hub</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #111;
+        }
+
+        header {
+            background-color: #28a745;
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        nav {
+            text-align: center;
+            background-color: #218838;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #28a745;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .service {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 250px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .service:hover {
+            transform: scale(1.05);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #28a745;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #218838;
+        }
+
+        /* Comment form styling */
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #28a745;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Health Hub</h1>
+        <p>Tunakulinda afya yako kwa huduma bora za afya. Wasiliana nasi sasa!</p>
+        <a href="https://wa.me/255799897275" target="_blank" class="btn">Tuma WhatsApp Sasa</a>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Huduma Zetu</a>
+        <a href="#contact">Contact</a>
+        <a href="#comments">Leave a Comment</a>
+    </nav>
+
+    <section id="about">
+        <h2>Kuhusu Health Hub</h2>
+        <p>Health Hub inakuletea huduma za kuchunguza na kutunza afya yako kwa gharama nafuu. Tunahakikisha kila mteja anapata huduma ya kitaalamu kwa wakati muafaka.</p>
+    </section>
+
+    <section id="services">
+        <h2>Huduma Zetu</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Kuchunguza Mwili</h3>
+                <p>Tunakuletea huduma za kuchunguza mfumo wa mwili mzima kwa shilingi 25,000.</p>
+            </div>
+            <div class="service">
+                <h3>Ushauri wa Afya</h3>
+                <p>Pata ushauri wa kitaalamu kuhusu afya yako na maradhi mbalimbali.</p>
+            </div>
+            <div class="service">
+                <h3>Supplements na Dawa</h3>
+                <p>Huduma za kupata virutubisho na dawa za afya kwa bei nafuu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Wasiliana Nasi</h2>
+        <p>Simu: +255 799 897 275</p>
+        <p>Email: <a href="mailto:healthhub@example.com">healthhub@example.com</a></p>
+        <a href="https://wa.me/255799897275" target="_blank" class="btn">Tuma WhatsApp Sasa</a>
+    </section>
+
+    <section id="comments">
+        <h2>Leave a Comment</h2>
+        <form id="commentForm">
+            <label for="name">Jina:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Namba ya Simu:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="message">Ujumbe wako:</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+            <button type="submit" class="btn">Tuma Comment</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Health Hub. Haki zote zimehifadhiwa.</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById("commentForm");
+
+        form.addEventListener("submit", function(e){
+            e.preventDefault();
+
+            const name = encodeURIComponent(document.getElementById("name").value);
+            const email = encodeURIComponent(document.getElementById("email").value);
+            const phone = encodeURIComponent(document.getElementById("phone").value);
+            const message = encodeURIComponent(document.getElementById("message").value);
+
+            // Kutuma kwenye WhatsApp
+            const whatsappNumber = "255799897275"; // namba yako
+            const waMessage = `Jina: ${name}%0AEmail: ${email}%0ANamba: ${phone}%0AUjumbe: ${message}`;
+            const waLink = `https://wa.me/${whatsappNumber}?text=${waMessage}`;
+
+            // Fungua WhatsApp chat
+            window.open(waLink, "_blank");
+
+            alert("Asante! Comment yako imetumwa kwa WhatsApp.");
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>

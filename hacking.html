@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethical Hacking | Health Hub</title>
+<style>
+body{
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin:0;
+  padding:20px;
+  background:#f4f6f9;
+}
+h1, h2, h3{
+  color:#2c3e50;
+}
+p, li{
+  margin:10px 0;
+}
+ul{
+  margin-left:20px;
+}
+.comment-section{
+  margin-top:50px;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+.comment-section h2{
+  margin-bottom:15px;
+}
+.comment-section form input, 
+.comment-section form textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+.comment-section form button{
+  padding:10px 15px;
+  background:#3498db;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+.comment-section form button:hover{
+  background:#2980b9;
+}
+.comment-list{
+  margin-top:20px;
+}
+.comment-item{
+  border-bottom:1px solid #ddd;
+  padding:10px 0;
+}
+.fab {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  text-decoration: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+.fab:hover{
+  transform: scale(1.1);
+}
+</style>
+</head>
+<body>
+
+<h1>Ethical Hacking – Learn, Explore & Protect</h1>
+
+<p>Karibu kwenye Health Hub! Hapa tunachambua dunia ya <strong>Ethical Hacking</strong>. Hii page imeundwa kwa ajili ya wanaotaka kujifunza:</p>
+
+<h2>1. Introduction to Ethical Hacking</h2>
+<p>Ethical hacking ni mbinu ya kupima usalama wa mifumo ya kompyuta na mitandao kwa njia ya kisheria. Lengo ni <strong>kubaini udhaifu kabla ya watapeli</strong> kuutumia.</p>
+
+<h2>2. Cybersecurity Awareness</h2>
+<ul>
+  <li>Jua hatari za phishing, malware, na ransomware</li>
+  <li>Andika passwords salama na unique kwa kila account</li>
+  <li>Tumia two-factor authentication (2FA) kila unapoweza</li>
+</ul>
+
+<h2>3. Safe Penetration Testing</h2>
+<p>Kabla ya kujaribu penetration testing:</p>
+<ul>
+  <li>Hakikisha una ruhusa ya mmiliki wa system</li>
+  <li>Tumia lab environment kwa majaribio</li>
+  <li>Document everything unachofanya ili iwe legal na reproducible</li>
+</ul>
+
+<h2>4. Tools & Techniques</h2>
+<p>Baadhi ya tools za ethical hacking:</p>
+<ul>
+  <li>Nmap – network scanning</li>
+  <li>Wireshark – packet analysis</li>
+  <li>Metasploit – penetration testing framework</li>
+  <li>Kali Linux tools – mapitio mbalimbali ya security</li>
+</ul>
+
+<h2>5. Advanced Tips</h2>
+<p>Ethical hackers bora huzingatia:</p>
+<ul>
+  <li>Kusoma documentation ya kila tool kabla ya kutumia</li>
+  <li>Kujifunza bug bounty platforms</li>
+  <li>Kuendelea kujifunza kwa vitabu, tutorials, na challenges online</li>
+</ul>
+
+<h2>6. Why Ethical Hacking Matters</h2>
+<p>Kwa kuingiza ethical hacking katika usalama wa digital, unaweza:</p>
+<ul>
+  <li>Kulinda data ya biashara na wateja</li>
+  <li>Kujenga trust kwa clients</li>
+  <li>Kupata career growth kama security professional</li>
+</ul>
+
+<!-- Comment Section -->
+<div class="comment-section">
+  <h2>Leave a Comment / Contact Us</h2>
+  <form id="commentForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="contact" placeholder="WhatsApp / Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Comment</button>
+  </form>
+  
+  <div class="comment-list" id="commentList"></div>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://whatsapp.com/channel/0029VbCa06X6LwHthZzr5c3O" target="_blank" class="fab">💬</a>
+
+<script>
+// Comments system using localStorage
+const commentForm = document.getElementById("commentForm");
+const commentList = document.getElementById("commentList");
+
+// Load existing comments
+let comments = JSON.parse(localStorage.getItem("comments")) || [];
+
+function renderComments(){
+  commentList.innerHTML = "";
+  comments.forEach(c=>{
+    if(c.page==="ethical-hacking.html"){
+      commentList.innerHTML += `
+      <div class="comment-item">
+        <strong>${c.name}</strong> (${c.contact})<br>
+        ${c.message}
+      </div>`;
+    }
+  });
+}
+renderComments();
+
+// Handle new comment
+commentForm.addEventListener("submit", e=>{
+  e.preventDefault();
+  const name = document.getElementById("name").value;
+  const contact = document.getElementById("contact").value;
+  const message = document.getElementById("message").value;
+  const page = "ethical-hacking.html";
+  
+  comments.push({name, contact, message, page});
+  localStorage.setItem("comments", JSON.stringify(comments));
+  
+  renderComments();
+  commentForm.reset();
+  alert("Comment sent! You can also contact us via WhatsApp.");
+});
+</script>
+
+</body>
+</html>

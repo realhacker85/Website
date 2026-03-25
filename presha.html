@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Hub - Presha</title>
+<meta name="description" content="Presha (Hypertension) ni hali ya hatari inayohusisha shinikizo la damu. Health Hub inatoa uchunguzi na matibabu ya kitaalamu.">
+<style>
+body{font-family:Arial,sans-serif;background:#fdf7f7;color:#111;margin:0;padding:0;}
+header{background:#2c3e50;color:#fff;text-align:center;padding:60px;}
+header .btn{padding:10px 25px;background:#fff;color:#2c3e50;border-radius:20px;text-decoration:none;font-weight:bold;}
+section{padding:40px 20px;max-width:900px;margin:auto;}
+img{display:block;margin:20px auto;width:300px;border-radius:15px;}
+form{margin-top:30px;background:#fff;padding:20px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.2);}
+form input,form textarea,form select{width:100%;padding:10px;margin-top:5px;border-radius:10px;border:1px solid #ccc;}
+form button{margin-top:20px;padding:12px;background:#2c3e50;color:#fff;border:none;border-radius:30px;}
+.contact-info{margin-top:30px;background:#dcdde1;padding:20px;border-radius:15px;text-align:center;}
+.comment{border-bottom:1px solid #ccc;padding:10px 0;}
+.btn-next{display:block;width:220px;margin:20px auto;text-align:center;background:#2c3e50;color:#fff;padding:12px;border-radius:25px;text-decoration:none;}
+p{line-height:1.8;margin-bottom:20px;}
+</style>
+
+<meta name="description" content="Health Hub Tanzania - Tiba ya kisukari, presha, UTI, PID, bawasili. Wasiliana nasi WhatsApp 255799897275">
+<meta name="keywords" content="tiba kisukari Tanzania, presha, UTI, PID, bawasili, health hub dar es salaam">
+<meta name="author" content="Health Hub">
+</head>
+<body>
+
+<header>
+<h1>Health Hub</h1>
+<p>Presha (High Blood Pressure)</p>
+<a href="https://wa.me/255799897275" class="btn">Tuma WhatsApp</a>
+</header>
+
+<section>
+<h2>Presha ni nini?</h2>
+<img src="https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg">
+<p>Presha ni hali ambapo nguvu ya damu dhidi ya mishipa ya damu huwa kubwa kuliko kawaida. Hii ni hali hatari sana kwa sababu mara nyingi haina dalili za wazi, lakini huathiri mwili polepole.</p>
+
+<p><strong>Dalili:</strong> Maumivu ya kichwa, kizunguzungu, moyo kwenda mbio, kupumua kwa shida, uchovu, kuona vibaya, na wakati mwingine nose bleeding.</p>
+
+<p><strong>Madhara:</strong> Stroke, heart attack, kidney failure, matatizo ya macho, na hata kifo. Presha huitwa “silent killer” kwa sababu inaweza kuua bila dalili za mapema.</p>
+
+<p><strong>Sababu:</strong> Ulaji wa chumvi nyingi, stress, uzito mkubwa, kutofanya mazoezi, pombe kupita kiasi, na historia ya familia.</p>
+
+<p><strong>Kinga:</strong> Mazoezi, kula chakula bora, kupunguza chumvi, kuepuka stress, na kufuatilia afya yako mara kwa mara.</p>
+
+<p>Health Hub inatoa huduma za kupima presha, ushauri wa lishe, dawa za kudhibiti presha, na ufuatiliaji wa wagonjwa kwa karibu.</p>
+
+<p>Ni muhimu sana kufuatilia afya yako kila siku. Presha inaweza kudhibitiwa kwa urahisi ikiwa itagundulika mapema. Usisubiri hadi hali iwe mbaya.</p>
+
+<p>Endelea kusoma na kuelimika. Kila hatua unayochukua leo inaweza kuokoa maisha yako kesho.</p>
+
+<p>Health Hub ipo kwa ajili yako kila wakati. Wasiliana nasi kwa msaada zaidi.</p>
+
+<p>Usipuuze dalili ndogo. Kila dalili inaweza kuwa mwanzo wa tatizo kubwa. Chukua hatua sasa.</p>
+
+<p>Afya yako ni muhimu kuliko kitu chochote. Linda moyo wako, linda maisha yako.</p>
+</section>
+
+<section>
+<h2>Tuma Comment</h2>
+<form id="commentForm">
+<input type="text" id="name" placeholder="Jina" required>
+<input type="email" id="email" placeholder="Email" required>
+<input type="tel" id="phone" placeholder="Simu" required>
+<input type="number" id="age" placeholder="Umri" required>
+<select id="gender"><option>Mwanaume</option><option>Mwanamke</option></select>
+<textarea id="symptoms" placeholder="Dalili" required></textarea>
+<input type="text" id="duration" placeholder="Muddo" required>
+<select id="severity"><option>Mchache</option><option>Kati</option><option>Mbaya</option></select>
+<textarea id="history" placeholder="Historia"></textarea>
+<textarea id="notes" placeholder="Maelezo"></textarea>
+<button type="submit">Tuma</button>
+</form>
+
+<a id="waButton" class="btn-next" href="#">Tuma WhatsApp</a>
+<a id="emailButton" class="btn-next" href="#">Tuma Email</a>
+
+<div id="commentsSection">
+<h3>Comments</h3>
+</div>
+</section>
+
+<section class="contact-info">
+<h3>Wasiliana Nasi</h3>
+<a href="tel:255799897275">Call: +255799897275</a>
+<a href="https://wa.me/255799897275">WhatsApp</a>
+<a href="https://www.facebook.com/healthhub">Facebook: Health Hub</a>
+<a href="mailto:healthhub@example.com">Email</a>
+<p>Dar es Salaam, Tanzania</p>
+</section>
+
+<!-- Button ya kurudi mwanzo -->
+<a href="tezidume.html" class="btn-next">Rudi Mwanzo</a>
+
+<script>
+const form=document.getElementById("commentForm");
+const comments=document.getElementById("commentsSection");
+
+form.addEventListener("submit",function(e){
+e.preventDefault();
+
+let name=document.getElementById("name").value;
+let comment=document.createElement("div");
+comment.classList.add("comment");
+comment.innerHTML=`<strong>${name}</strong><p>Comment imetumwa</p>`;
+comments.appendChild(comment);
+
+alert("Comment imeonekana!");
+form.reset();
+});
+</script>
+
+<!-- FLOAT BUTTON -->
+<button onclick="toggleChat()" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;border:none;border-radius:50%;width:60px;height:60px;font-size:22px;">💬</button>
+
+<!-- CHATBOX -->
+<div id="chatbox" style="display:none;position:fixed;bottom:90px;right:20px;width:300px;background:#fff;border-radius:15px;padding:10px;box-shadow:0 0 10px rgba(0,0,0,0.3);">
+<h4>Health AI</h4>
+<div id="messages" style="height:200px;overflow:auto;"></div>
+<input id="input" placeholder="Uliza swali..." style="width:100%;">
+<button onclick="send()">Send</button>
+</div>
+
+<script>
+function toggleChat(){
+let box=document.getElementById("chatbox");
+box.style.display = box.style.display==="none" ? "block" : "none";
+}
+
+async function send(){
+let input=document.getElementById("input").value;
+let messages=document.getElementById("messages");
+
+messages.innerHTML+=`<p><b>You:</b> ${input}</p>`;
+
+// ⚠️ Replace with your API
+let reply="Samahani, AI bado haijaunganishwa.";
+
+messages.innerHTML+=`<p><b>AI:</b> ${reply}</p>`;
+document.getElementById("input").value="";
+}
+</script>
+
+</body>
+</html>

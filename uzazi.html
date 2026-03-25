@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Hub - Matatizo ya Uzazi</title>
+<style>
+body{font-family:Arial,sans-serif;background:#fdf7f7;color:#111;margin:0;padding:0;}
+header{background:#e74c3c;color:#fff;text-align:center;padding:60px;}
+header h1{margin-bottom:10px;}
+header p{margin-bottom:20px;}
+header .btn{padding:10px 25px;background:#fff;color:#e74c3c;border-radius:20px;text-decoration:none;font-weight:bold;}
+header .btn:hover{background:#fce5e5;}
+section{padding:40px 20px;max-width:900px;margin:auto;}
+section img{display:block;margin:20px auto;width:300px;border-radius:15px;}
+.btn-next{display:block;width:220px;text-align:center;margin:20px auto;background:#c0392b;color:#fff;padding:12px;border-radius:25px;text-decoration:none;font-weight:bold;}
+.btn-next:hover{background:#e74c3c;}
+form{margin-top:30px;background:#fff;padding:20px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.2);}
+form label{font-weight:bold;margin-top:10px;display:block;}
+form input,form textarea,form select{width:100%;padding:10px;margin-top:5px;border-radius:10px;border:1px solid #ccc;font-size:1rem;}
+form button{margin-top:20px;padding:12px 25px;background:#c0392b;color:#fff;border-radius:30px;border:none;cursor:pointer;font-weight:bold;transition:0.3s;}
+form button:hover{background:#e74c3c;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Health Hub</h1>
+<p>Matatizo ya Uzazi: Uchunguzi, Matibabu na Ushauri wa Kitaalamu</p>
+<a href="https://wa.me/255799897275" target="_blank" class="btn">Tuma WhatsApp Sasa</a>
+</header>
+
+<section>
+<h2>Matatizo ya Uzazi</h2>
+<img src="https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg" alt="Reproductive Health">
+<p>Matatizo ya uzazi ni matatizo yanayohusiana na reproductive system ya mwanamke au mwanaume, na yanaweza kuathiri uwezo wa kupata mimba.  
+Baadhi ya matatizo ya uzazi ni pamoja na:</p>
+<ul>
+<li><strong>Infertility / Ukosefu wa Uzaaji:</strong> Kushindwa kupata mimba baada ya kujaribu kwa mwaka mmoja au zaidi.</li>
+<li><strong>Endometriosis:</strong> Maeneo ya tishu ya uterasi yanayokua nje ya uterasi, husababisha maumivu makali na bleeding isiyo ya kawaida.</li>
+<li><strong>Polycystic Ovary Syndrome (PCOS):</strong> Hormonal imbalance inayosababisha irregular periods, cysts kwenye ovarian na matatizo ya fertility.</li>
+<li><strong>Male Reproductive Disorders:</strong> Pamoja na low sperm count, impotence, au infections ambazo zinapunguza fertility.</li>
+<li><strong>Pelvic Pain na Infections:</strong> PID au infections nyingine zinazoweza kuathiri reproductive organs.</li>
+<li><strong>Menstrual Disorders:</strong> Bleeding isiyo ya kawaida, cramps kali au absence ya menses.</li>
+</ul>
+<p>Dalili zinazoweza kuonyesha matatizo ya uzazi ni pamoja na:</p>
+<ul>
+<li>Kuchelewa au kushindwa kupata mimba</li>
+<li>Bleeding isiyo ya kawaida</li>
+<li>Maumivu ya pelvic au wakati wa intercourse</li>
+<li>Infertility ya muda mrefu</li>
+<li>Uchanganuzi wa hormonal imbalance</li>
+</ul>
+<p>Health Hub inatoa uchunguzi wa kina, matibabu, na ushauri wa kitaalamu ili kusaidia wagonjwa kupata suluhisho sahihi kwa matatizo yao ya uzazi.</p>
+
+<a href="tezidume.html" class="btn-next">Endelea Tezidume</a>
+</section>
+
+<section>
+<h2>Tuma Comment / Maoni</h2>
+<form id="commentForm">
+<label for="name">Jina:</label>
+<input type="text" id="name" required>
+
+<label for="email">Email:</label>
+<input type="email" id="email" required>
+
+<label for="phone">Namba ya Simu:</label>
+<input type="tel" id="phone" required>
+
+<label for="age">Umri:</label>
+<input type="number" id="age" required>
+
+<label for="gender">Jinsia:</label>
+<select id="gender" required>
+<option value="">Chagua</option>
+<option value="Mwanaume">Mwanaume</option>
+<option value="Mwanamke">Mwanamke</option>
+<option value="Nyingine">Nyingine</option>
+</select>
+
+<label for="symptoms">Dalili / Symptoms:</label>
+<textarea id="symptoms" rows="3" required></textarea>
+
+<label for="duration">Muddo wa dalili / Duration:</label>
+<input type="text" id="duration" placeholder="Mfano: wiki 2" required>
+
+<label for="severity">Upekee wa dalili / Severity:</label>
+<select id="severity" required>
+<option value="">Chagua</option>
+<option value="Mchache">Mchache</option>
+<option value="Kati">Kati</option>
+<option value="Mbaya">Mbaya</option>
+</select>
+
+<label for="history">Historia ya Matibabu / Medical History:</label>
+<textarea id="history" rows="3"></textarea>
+
+<label for="notes">Maelezo ya ziada / Additional Notes:</label>
+<textarea id="notes" rows="3"></textarea>
+
+<button type="submit">Tuma Comment</button>
+</form>
+
+<a id="waButton" class="btn-next" href="#" target="_blank">Tuma Comments kwa WhatsApp</a>
+<a id="emailButton" class="btn-next" href="#" target="_blank">Tuma Comments kwa Email</a>
+</section>
+
+<script>
+const form=document.getElementById("commentForm");
+const waButton=document.getElementById("waButton");
+const emailButton=document.getElementById("emailButton");
+
+form.addEventListener("submit",function(e){
+e.preventDefault();
+const name=encodeURIComponent(document.getElementById("name").value);
+const email=encodeURIComponent(document.getElementById("email").value);
+const phone=encodeURIComponent(document.getElementById("phone").value);
+const age=encodeURIComponent(document.getElementById("age").value);
+const gender=encodeURIComponent(document.getElementById("gender").value);
+const symptoms=encodeURIComponent(document.getElementById("symptoms").value);
+const duration=encodeURIComponent(document.getElementById("duration").value);
+const severity=encodeURIComponent(document.getElementById("severity").value);
+const history=encodeURIComponent(document.getElementById("history").value);
+const notes=encodeURIComponent(document.getElementById("notes").value);
+
+const whatsappNumber="255799897275";
+const waMessage=`Jina: ${name}%0AEmail: ${email}%0ANamba: ${phone}%0AUmri: ${age}%0AJinsia: ${gender}%0ADalili: ${symptoms}%0AMuddo: ${duration}%0AUpekee: ${severity}%0AHistoria: ${history}%0AMaelezo: ${notes}`;
+waButton.href=`https://wa.me/${whatsappNumber}?text=${waMessage}`;
+
+const mailtoSubject=encodeURIComponent("Comment kutoka Health Hub Website");
+const mailtoBody=`Jina: ${name}\nEmail: ${email}\nNamba: ${phone}\nUmri: ${age}\nJinsia: ${gender}\nDalili: ${symptoms}\nMuddo: ${duration}\nUpekee: ${severity}\nHistoria: ${history}\nMaelezo: ${notes}`;
+emailButton.href=`mailto:healthhub@example.com?subject=${mailtoSubject}&body=${encodeURIComponent(mailtoBody)}`;
+
+alert("Comment yako iko tayari kutumwa! Bonyeza WhatsApp au Email button hapa chini.");
+form.reset();
+});
+</script>
+
+</body>
+</html>
